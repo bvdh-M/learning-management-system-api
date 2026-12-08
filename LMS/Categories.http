@@ -1,0 +1,14 @@
+﻿GET https://localhost:7250/api/categories
+
+###
+GET https://localhost:7250/api/categories/3
+
+
+###
+POST https://localhost:7250/api/categories
+
+Content-Type: application/json
+
+{
+  "name": "design"
+}
